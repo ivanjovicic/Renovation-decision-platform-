@@ -212,3 +212,28 @@ https://www.krov.top/ — browser voting without installing app, finance, faults
 https://omniproup.com/ — supplier application; receiving offers and invoices described in indexed page; direct page returned no readable text on recheck; hands-on verification required.
 https://software.mxsoft.rs/ezajednica/ — listed EUR 100/5 years for up to 30 communities.
 All VENDOR_CLAIM; publication dates UNKNOWN; checked 2026-12-01. No verified adoption, quality or like-for-like normalization claim. Don't conflate offer intake, bid comparison and actual independent scope analysis.
+
+## Second-angle sources — 2026-12-01
+
+- S43 — EBRD Banca Intesa GEFF III project 57564 | https://www.ebrd.com/home/work-with-us/projects/psd/57564.html | Published: 2026-06-18 disclosure; approved 2026-09-23 | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
+- S44 — EBRD ProCredit GEFF project 57306 | https://www.ebrd.com/home/work-with-us/projects/psd/57306.html | Published: 2026-05-28 disclosure; approved 2026-05-26 | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
+- S45 — NLB GEFF retail product | https://www.nlb.rs/stanovnistvo/krediti/potrosacki-krediti-za-unapredjenje-energetske-efikasnosti-geff | Published: UNKNOWN; example dated 2025-09-15 | Checked: 2026-12-01 | VENDOR_CLAIM
+- S46 — UniCredit energy efficiency credit | https://www.unicreditbank.rs/rs/pi/kredit/energetska_efikasnost1.html | Published: UNKNOWN | Checked: 2026-12-01 | VENDOR_CLAIM
+- S47 — EBRD first Serbian housing association green financing | https://www.ebrd.com/home/news-and-events/news/2024/ebrd-pioneers-green-financing-for-housing-associations-in-serbia.html | Published: 2024 (day not established) | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
+- S48 — EBRD 3 Banka project 56936 | https://www.ebrd.com/home/work-with-us/projects/psd/56936.html | Published: 2025 (day not established) | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
+- S49 — GEFF eligibility assessment | https://ebrdgeff.com/serbia/the-programme/eligibility-assessment-services/ | Published: UNKNOWN | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
+- S50 — GEFF technology selector project steps | https://ebrdgeff.com/serbia/how-to-apply/step-by-step-process-for-technology-selector-projects/ | Published: UNKNOWN | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
+- S51 — GEFF assisted projects steps | https://ebrdgeff.com/serbia/how-to-apply/step-by-step-process-for-assisted-projects/ | Published: UNKNOWN | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
+- S52 — GEFF grant support | https://ebrdgeff.com/serbia/grant-support/ | Published: UNKNOWN | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
+- S53 — GEFF terms and conditions | https://ebrdgeff.com/serbia/terms-and-conditions/ | Published: UNKNOWN (living terms) | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
+- S54 — Beohost company history | https://beohost.rs/o-nama | Published: UNKNOWN; describes 2020 portfolio disposal | Checked: 2026-12-01 | VENDOR_CLAIM
+- S55 — Belgraderenting cooperation | https://www.belgraderenting.com/sr/izdavanje-apartmana-bg/poslovna-saradnja | Published: UNKNOWN | Checked: 2026-12-01 | VENDOR_CLAIM
+- S56 — Sanis apartment maintenance | https://sanis.rs/odrzavanje-stanova-beograd/ | Published: UNKNOWN | Checked: 2026-12-01 | VENDOR_CLAIM
+- S57 — Direk Projekt design and BOQ price examples | https://direkprojekt.com/projektovanje-objekata/ | Published: UNKNOWN | Checked: 2026-12-01 | VENDOR_CLAIM
+- S58 — Serbian architects association professional service standard recommendations | https://www.u-a-s.rs/preporuke-za-profesionalnu-praksu/item/183-preporuke-o-standardu-arhitektonskih-usluga.html | Published: 2017 (day not established) | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
+- S59 — Generali household insurance product example | https://www.generali.rs/web_osiguranje/osiguranje_domacinstva.980.html?step=1 | Published: UNKNOWN | Checked: 2026-12-01 | VENDOR_CLAIM
+- S60 — Generali home insurance scope and exclusions | https://www.generali.rs/fizicka_lica/imovina/osiguranje_kuce_i_stana.1072.html | Published: UNKNOWN | Checked: 2026-12-01 | VENDOR_CLAIM
+- S61 — Ministry SURCE programme | https://mre.gov.rs/tekst/2149/projekat-cista-energija-i-energetska-efikasnost-za-gradjane-surce.php | Published: UNKNOWN (living programme page) | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
+- S62 — Ministry municipality call | https://www.mre.gov.rs/tekst/sr/4362/javni-poziv-za-gradove-i-opstine.php | Published: 2025 (call 2025-05-05–23) | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
+- S63 — Ministry public buildings call | https://www.mre.gov.rs/vest/sr/15526/raspisan-javni-poziv-za-energetsku-sanaciju-objekata-od-javnog-znacaja.php | Published: 2026-04-09 | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
+- S64 — Window supplier GEFF page | https://www.biropiramida.rs/sr/subvencije-geff | Published: UNKNOWN | Checked: 2026-12-01 | VENDOR_CLAIM

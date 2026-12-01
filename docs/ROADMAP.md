@@ -232,3 +232,5 @@ See VALIDATION_KPI_RISK_PLAN.md section 11 and D-013–D-016.
 
 ### Second-pass priority (2026-12-01)
 R0-B incumbent kill-check and manual paid decision report before any standalone building-manager UI; parallel R0-W windows screen. Use revised pricing/capacity/stop rules in validation plan and D-017; no new release gate, no replacement of bathroom R0 and no MVP authorization. If existing management software solves the decision task, stop standalone lane or test paid add-on only with evidence.
+
+[Current decision snapshot](CURRENT_DECISION_SNAPSHOT.md)

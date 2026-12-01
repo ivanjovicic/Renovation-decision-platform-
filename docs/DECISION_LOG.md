@@ -83,3 +83,7 @@
 **Status:** proposed validation refinement.
 **Decision:** S41–S42 make generic management/voting/offer-intake differentiation untenable. Test a paid independent decision report against existing software and spreadsheets; use updated R0-B pricing/stop rule. Defer platform integration until real demand. Existing R0 and legal gates unchanged.
 **Reason:** published low-cost full-suite alternatives; no evidence of independent quote analysis demand or actual payment yet.
+
+## D-018 — PROPOSED (2026-12-01)
+
+Focus the shared 10h allocation on R0-B recurring manager discovery and incumbent comparison; GEFF is an upstream context, not a new product or payer assumption. Keep R0-W desk-only and defer R0-C, short-term rentals, expert pivot, insurance and showroom outreach. Preserve initial bathroom scope and all original gates/thresholds. See [snapshot](CURRENT_DECISION_SNAPSHOT.md).
