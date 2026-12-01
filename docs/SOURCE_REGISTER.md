@@ -197,3 +197,18 @@ https://www.021.rs/info/srbija/385073/dijaspora-rado-ulaze-u-nekretnine-u-srbiji
 
 ## S40 — Viber developer constraints
 https://developers.viber.com/docs/all/ — new bots commercial terms since 2024-02-05, opt-in messaging. Manual link workflow first; bot economics and consent require verification.
+
+## S41 — Moja Zajednica: cenovnik i funkcije
+https://mojazajednica.rs/cenovnik/
+https://mojazajednica.rs/specifikacija/
+VENDOR_CLAIM; date published UNKNOWN; checked 2026-12-01. Listed monthly RSD 0/1 building, 1,290/5, 2,699/30, 5,499/100; annual discounts. Standard includes finance, documents, e-voting and meetings. Strong price anchor, not paid adoption evidence.
+
+## S42 — Existing building-management products (Serbia)
+https://www.zgradonacelnik.rs/ — faults, contractor work orders, meetings and voting.
+https://upravnikpro.com/ — resident portal, decisions, faults and contractors.
+https://zgradahub.rs/ — supplier/contracts and ticketing.
+https://esz.rs/za-upravnike — voting, PDF minutes.
+https://www.krov.top/ — browser voting without installing app, finance, faults.
+https://omniproup.com/ — supplier application; receiving offers and invoices described in indexed page; direct page returned no readable text on recheck; hands-on verification required.
+https://software.mxsoft.rs/ezajednica/ — listed EUR 100/5 years for up to 30 communities.
+All VENDOR_CLAIM; publication dates UNKNOWN; checked 2026-12-01. No verified adoption, quality or like-for-like normalization claim. Don't conflate offer intake, bid comparison and actual independent scope analysis.
