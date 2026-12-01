@@ -59,3 +59,22 @@
 **Status:** accepted  
 **Decision:** Use reference SKU samples and later authorized partner feeds/APIs.  
 **Reason:** price volatility, terms-of-use risk and data-ops burden can distract from the core decision asset.
+
+## D-013 — Test recurring buyers before B2C-only commitment
+**Status:** proposed validation decision, not PMF.
+**Decision:** extend R0 to building-management organizers and contractor-led reports; retain homeowner control and existing R0 gates.
+**Reason:** registry and maintenance workflow suggest reachable buyers (S34–S35), not payment demand.
+
+## D-014 — Parallel windows sample, no vertical switch
+**Status:** hypothesis.
+**Decision:** compare 10 window offers with bathroom R0 on material-value mapping, cleanup time, omissions and repeat demand. Explicit evidence-backed decision required to change vertical.
+**Reason:** measurable specifications and subsidy context (S37) may improve comparability.
+
+## D-015 — Scope-first manual report; benchmark only with data
+**Status:** proposed validation decision.
+**Decision:** scope gaps, clarifications and comparable totals without invented prices. Test professional paid reports before changing calculator-first order.
+**Reason:** free/low-cost competitors (S38); repeat decision value and price data remain hypotheses.
+
+## D-016 — Authorization concept, not shared code or legal assurance
+**Status:** BLOCKED for production/consolidation.
+**Decision:** explore immutable estimate/version/consent/change/evidence concept with Servis Approval only after independent buyer validation and Serbian counsel review (S36). No shared service extraction, payment handling or legal guarantee.
