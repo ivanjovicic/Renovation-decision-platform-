@@ -180,3 +180,7 @@ Preferred sequence:
 7. aggregate B2B intelligence only after privacy/sample thresholds.
 
 This order maximizes trust and minimizes two-sided marketplace risk.
+
+## 11. 2026-12-01 — recurring payer discovery (proposed)
+
+Test professional management organizers first, then registered contractors and designers; retain homeowner one-off as control. Payer may be organizer, community or homeowner; establish decision authority and procurement rules. Sell neutral comparison, not lead placement, contractor ranking or compliance guarantee. Price probes and thresholds in VALIDATION_KPI_RISK_PLAN.md section 11. Recurring plan requires repeat use and positive cost-to-serve, not survey intent. No subsidy dependency or bot spend before proof. Later diaspora and agency channel after manual evidence. Disclose contractor sponsorship and preserve neutrality; no payment custody/escrow.
