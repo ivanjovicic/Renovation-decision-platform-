@@ -185,3 +185,16 @@ Proceed only with the narrow decision/data wedge. The market validates the workf
 The product wins if it becomes the best answer to:
 
 > “I have this exact scope and these exact quotes in this part of Serbia, today. What is missing, what is comparable, what is plausible, and what will I probably end up paying?”
+
+## 8. 2026-12-01 buyer-first research refresh (proposed)
+
+- Professional building managers: strongest new discovery hypothesis, not validated PMF. PKS registry and dated count (S34) support reachability; Art. 53 three-offer rule concerns proposed maintenance fee (S35), not every procurement. Test organizer managing multiple communities as payer, assembly as decision-maker, residents as recipients; identify existing tools, procurement frequency, authority and conflicts. Roof/facade/lift comparisons need professional scope/specs.
+- Energy renovation: ~10k households/131 local units in 2023 and ~12k/137 in 2024. SURCE scale and planned November 2027 end support windows/insulation demand (S37). Public funding does not establish inflated quotes or municipal procurement demand; test actual administrative gap. No subsidy finder or dependency on successor funding.
+- Windows vs bathroom: potentially easier to normalize dimensions, frame/profile, glazing, whole-window Uw vs glass Ug, installation/removal, shutters, finish, VAT/warranty. Not interchangeable by m² alone. Screen 10 real window offers against bathroom R0.
+- Free BidCompare AI already checks omissions/questions; low-cost Remodel Bid Compare exists (S38). Neither proves Serbian consumers will not pay. Local taxonomy, comparable data and repeat workflow remain hypotheses.
+- Contractor-led quote/change approval may reduce disputes (S39 anecdote). Retain independence and payer disclosure; no accusations, escrow or automatic payment protection. Offers are not realized prices.
+- Diaspora remote oversight is secondary, not proven by dated apartment purchase estimates (S39); photos document reported milestones, cannot certify waterproofing/safety. Qualified inspection where required.
+- Real-estate portal readiness report is later O1 channel hypothesis, not proven moat. Manual agency referral before integration.
+- Manual share-link first, no native app or Viber bot before economics/consent check (S40). Later owner-controlled renovation passport is evidence export, not certified property condition.
+
+Prioritize recurring professional payer and comparative vertical research within R0. Preserve homeowner control and existing R0 gates. No production pivot or portfolio ranking without repeat paid demand and decision value.
