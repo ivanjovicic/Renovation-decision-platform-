@@ -168,3 +168,32 @@ https://www.gradjevinskimaterijali.rs/cena-gradjevinskog-materijala-u-srbiji-pre
 https://www.gradjevinskimaterijali.rs/cene-gradjevinskog-materijala-jun-2026/
 
 Javni mesečni snapshot; navodi regionalne/transportne razlike i česte korekcije cena. Koristiti kao sekundarni signal i argument za recency model, ne kao autoritativni live feed.
+
+## S34 — PKS professional manager register
+https://pks.rs/komorske-usluge/profesionalni-upravnici-zgrada
+Official registry channel. https://biznis.kurir.rs/nekretnine/10171335/koliko-novca-upravnik-zgrade-zaradjuje-mesecno cites 1,442 registered managers as of October 2025, not current count, firms or paying buyers.
+
+## S35 — Housing and building maintenance law
+https://www.paragraf.rs/propisi/zakon_o_stanovanju_i_odrzavanju_zgrada.html
+Professional manager proposes common-area maintenance fee based on at least three collected offers (Art. 53); not blanket three-bid procurement rule for every repair. Assembly/contract authority must be checked.
+
+## S36 — Consumer protection act, 35/2026
+https://pravno-informacioni-sistem.rs/eli/rep/sgrs/skupstina/zakon/2026/35/1/reg
+https://lexarhiva.rs/propisi/zakon-o-zastiti-potrosaca-35-2026/glava-x/clan-96
+Articles 92/96: additional work and specified calculation above RSD 5,000, written consent before service, retention one year after performance. Scope/exceptions, consumer status and specific consent UI require counsel.
+
+## S37 — SURCE programme
+https://www.mre.gov.rs/tekst/sr/4362/javni-poziv-za-gradove-i-opstine.php
+https://www.mre.gov.rs/vest/sr/4740/u-137-gradova-i-opstina-gradjani-ce-moci-da-konkursisu-za-subvencije-za-mere-energetske-efikasnosti.php
+https://www.mre.gov.rs/tekst/sr/2149/projekat-cista-energija-i-energetska-efikasnost-za-gradjane-surce.php
+Official ~10k households in 131 local units (2023), ~12k in 137 (2024); not 22k all in the same 137 units. Current programme page states initial 25k target met, expected ~40k by end; do not mix with wider national programme counts. https://www.rts.rs/lat/vesti/ekonomija/5882766/energetska-efikasnost-maja-vukadinovic.html reports closing November 2027, 50–65% for eligible measures/packages; verify each call/cap; no successor assured.
+
+## S38 — Quote comparison competitors
+https://www.greatbuildz.com/bidcompare-ai/ — free bid checking/comparison, contractor-referral-funded, California-specific matching/rules; also offers omission questions. https://apps.apple.com/us/app/remodel-bid-compare/id6762044670 — USD 4.99 US store, manual local comparison, not market price database; no demonstrated local traction. Vendor listing evidence only.
+
+## S39 — Contractor dispute / diaspora signals
+https://www.021.rs/bbc/bbc/356400/renoviranje-stana-kako-naci-dobrog-majstora-i-zasto-oni-zaradjuju-kao-ajtijevci-u-srbiji — 2023 anecdote about nonpayment after partial work; not prevalence data.
+https://www.021.rs/info/srbija/385073/dijaspora-rado-ulaze-u-nekretnine-u-srbiji-zasto-kakve-stanove-biraju-i-sta-im-je-jos-vazno — 2024 estimate of 1,500–2,200 Belgrade purchases, not current annual renovation TAM; new builds common in cited segment.
+
+## S40 — Viber developer constraints
+https://developers.viber.com/docs/all/ — new bots commercial terms since 2024-02-05, opt-in messaging. Manual link workflow first; bot economics and consent require verification.
