@@ -239,3 +239,7 @@ The platform may later prepare a structured handoff package, but must never clai
 State energy-renovation subsidies remain meaningful, but a generic subsidy finder is not a differentiation: KojiDaBiram.rs already has an active 2026 municipality/subsidy experience. [S31][S32]
 
 Later feature: flag potentially relevant measures and link to official current calls; do not own eligibility truth.
+
+## 13. 2026-12-01 — Buyer-first candidate (proposed)
+
+R0 may validate building-manager and contractor-led workflows alongside original homeowner/bathroom thesis. Manual scope-gap/clarification/normalized comparison is useful without price observations; never invent ranges. Windows are parallel screening, not approved replacement. Existing R0 gates remain. Resident-facing comparison supports assembly decision, not replaces it; contractor estimate supports change requests, not legal assurance. Future owner-controlled renovation passport records submitted evidence, not certification. No Viber bot, portal integration, payments, shared authorization engine or production MVP until respective gates. See D-013–D-016 and validation plan section 11.
