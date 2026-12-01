@@ -184,3 +184,15 @@ Narrow/pivot if:
 - users want contractor discovery but do not value independent quote analysis;
 - privacy/consent makes actual-data contribution impractical;
 - partner monetization pressures the benchmark toward sponsored outcomes.
+
+## 11. 2026-12-01 — 30-day buyer-first experiments (candidate thresholds, not results)
+
+R0-B (managers): 10 qualified interviews across distinct organizers where possible. Ask about last actual roof/facade/lift/maintenance comparison, projects/buildings, chooser/payer, offer requirements, existing software, assembly workflow, disputes, time/budget. Obtain 3 anonymized quote sets, produce 3 manual comparison packs and observe decision feedback. Probe RSD 2,000/5,000 per report or RSD 5,000/12,000 monthly (hypotheses only). Continue if >=3 recurring cases, >=2 organizers submit documents and use/schedule second report, >=1 paid or signed invoice-ready pilot. Stop/pivot if authority, access, trust or unit economics fail.
+
+R0-W (windows): 10 real offers from >=3 suppliers/channels, permission for anonymized use. Capture dimensions/count/opening, frame/profile, glass composition, Uw vs Ug, hardware, sealing, installation/removal, finishing, shutters, delivery, VAT/warranty, official call eligibility. Candidate >=80% material-value mapping medium/high confidence, <=20 min median cleanup after stabilization; measure critical omission false positives/clarification response; compare to bathroom. Separate offer/accepted/invoice/paid evidence. Screening only, not R0 replacement or benchmark release.
+
+R0-C (contractors): 5 registered contractors, last change/dispute/payment workflow; 2 real cases of versioned scope/additional-work clarification by manual report. Compare Viber/phone baseline, payer and repeat frequency. No actual payment processing or consent compliance claim. Counsel before live digital authorization. Optional 3 diaspora owners test milestone/photo checklist and paid independent review; photos are not quality certification.
+
+Subsidy: 2 municipal programme operators/authorized installers to clarify process and actual gap; no fraud inference or public buyer assumed. Portal: 2 buyer agents test manual readiness report, no integration. Manual link/opted-in messaging; bot only after cost/consent proof.
+
+Capture role/authority (pseudonym), dated incident, baseline, permissions, report, decision change, time/cost-to-serve, price offered, commitment, disconfirming evidence. No invented data or public PII. Day 30 CONTINUE / ADJUST / STOP by repeat paid demand, normalization cost, decision value and acquisition friction. Existing R0 gates remain intact pending explicit reviewed amendment. No production MVP authorization.
