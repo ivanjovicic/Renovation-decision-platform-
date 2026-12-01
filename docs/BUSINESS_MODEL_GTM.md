@@ -184,3 +184,7 @@ This order maximizes trust and minimizes two-sided marketplace risk.
 ## 11. 2026-12-01 — recurring payer discovery (proposed)
 
 Test professional management organizers first, then registered contractors and designers; retain homeowner one-off as control. Payer may be organizer, community or homeowner; establish decision authority and procurement rules. Sell neutral comparison, not lead placement, contractor ranking or compliance guarantee. Price probes and thresholds in VALIDATION_KPI_RISK_PLAN.md section 11. Recurring plan requires repeat use and positive cost-to-serve, not survey intent. No subsidy dependency or bot spend before proof. Later diaspora and agency channel after manual evidence. Disclose contractor sponsorship and preserve neutrality; no payment custody/escrow.
+
+### Second-pass pricing and distribution (2026-12-01)
+
+Local incumbent prices (S41/S42) invalidate an assumption of uncontested portfolio SaaS pricing. Start with RSD 1,500–3,000 per narrowly scoped manual report; RSD 2,000–3,000/month portfolio probe only after repeat demand and explicit scope/limits. These replace initial high subscription anchor for first test, not evidence of willingness to pay. Avoid standalone manager suite; PDF/Excel export first, integration/add-on only after a vendor or buyer commits. Identify authority and funding source in each case rather than assuming community fund eligibility. Unit economics and neutral payer disclosure are mandatory.
