@@ -78,3 +78,8 @@
 ## D-016 — Authorization concept, not shared code or legal assurance
 **Status:** BLOCKED for production/consolidation.
 **Decision:** explore immutable estimate/version/consent/change/evidence concept with Servis Approval only after independent buyer validation and Serbian counsel review (S36). No shared service extraction, payment handling or legal guarantee.
+
+## D-017 — Incumbent kill-check before any building-manager software
+**Status:** proposed validation refinement.
+**Decision:** S41–S42 make generic management/voting/offer-intake differentiation untenable. Test a paid independent decision report against existing software and spreadsheets; use updated R0-B pricing/stop rule. Defer platform integration until real demand. Existing R0 and legal gates unchanged.
+**Reason:** published low-cost full-suite alternatives; no evidence of independent quote analysis demand or actual payment yet.
