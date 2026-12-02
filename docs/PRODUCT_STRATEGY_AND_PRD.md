@@ -245,3 +245,7 @@ Later feature: flag potentially relevant measures and link to official current c
 R0 may validate building-manager and contractor-led workflows alongside original homeowner/bathroom thesis. Manual scope-gap/clarification/normalized comparison is useful without price observations; never invent ranges. Windows are parallel screening, not approved replacement. Existing R0 gates remain. Resident-facing comparison supports assembly decision, not replaces it; contractor estimate supports change requests, not legal assurance. Future owner-controlled renovation passport records submitted evidence, not certification. No Viber bot, portal integration, payments, shared authorization engine or production MVP until respective gates. See D-013–D-016 and validation plan section 11.
 
 [Current decision snapshot](CURRENT_DECISION_SNAPSHOT.md)
+
+### 2026-12-02 — Conditional acceptance-evidence adjacency
+
+D-019: after existing R0-B, validate a manual post-renovation scope-to-actual acceptance pack with repeat managers. Rental move-in/out evidence is deferred; local substitutes already exist. See [market research](MARKET_AND_OPPORTUNITY_RESEARCH.md) and S65–S73. Not MVP scope, no extra current hours, no change to R0 gates, no automated deposit/liability decisions.
