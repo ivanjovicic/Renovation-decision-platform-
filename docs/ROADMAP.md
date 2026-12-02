@@ -218,3 +218,19 @@ Test documentation-readiness and official-link assistance only after core projec
 
 ### Explicit sequencing rule
 Do not start broad leads/commerce while benchmark density is weak. A biased or low-confidence benchmark destroys the core trust asset faster than early lead revenue can compensate.
+
+## 2026-12-01 — R0 buyer/vertical validation extension (proposed)
+
+Before R1–R5 software investment, test recurring buyer and scope-first report while preserving bathroom R0 and its exact gates:
+1. Interview 10 managers/organizers; obtain anonymized recent multi-offer cases and manually produce resident/assembly-ready comparison. Identify payer, authority, existing software and repeat volume.
+2. Normalize 10 window offers as parallel feasibility sample; compare against bathroom on material-value mapping, cleanup, omissions and decision value.
+3. Test contractor-led versioned scope/extra-work clarification and remote-owner evidence manually; no production authorization/payment.
+4. If R0 data and decision gates pass, owner may choose report-first before public calculator; if recurring buyer wins, explicit scope/vertical decision and adjusted promotion criteria needed. No silent replacement of bathroom sample.
+5. Subsidy authority, portal, bot and passport are deferred experiments. No benchmark without data gate or engineering/eligibility claims.
+
+See VALIDATION_KPI_RISK_PLAN.md section 11 and D-013–D-016.
+
+### Second-pass priority (2026-12-01)
+R0-B incumbent kill-check and manual paid decision report before any standalone building-manager UI; parallel R0-W windows screen. Use revised pricing/capacity/stop rules in validation plan and D-017; no new release gate, no replacement of bathroom R0 and no MVP authorization. If existing management software solves the decision task, stop standalone lane or test paid add-on only with evidence.
+
+[Current decision snapshot](CURRENT_DECISION_SNAPSHOT.md)

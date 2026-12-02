@@ -59,3 +59,35 @@
 **Status:** accepted  
 **Decision:** Use reference SKU samples and later authorized partner feeds/APIs.  
 **Reason:** price volatility, terms-of-use risk and data-ops burden can distract from the core decision asset.
+
+## D-013 — Test recurring buyers before B2C-only commitment
+**Status:** proposed validation decision, not PMF.
+**Decision:** extend R0 to building-management organizers and contractor-led reports; retain homeowner control and existing R0 gates.
+**Reason:** registry and maintenance workflow suggest reachable buyers (S34–S35), not payment demand.
+
+## D-014 — Parallel windows sample, no vertical switch
+**Status:** hypothesis.
+**Decision:** compare 10 window offers with bathroom R0 on material-value mapping, cleanup time, omissions and repeat demand. Explicit evidence-backed decision required to change vertical.
+**Reason:** measurable specifications and subsidy context (S37) may improve comparability.
+
+## D-015 — Scope-first manual report; benchmark only with data
+**Status:** proposed validation decision.
+**Decision:** scope gaps, clarifications and comparable totals without invented prices. Test professional paid reports before changing calculator-first order.
+**Reason:** free/low-cost competitors (S38); repeat decision value and price data remain hypotheses.
+
+## D-016 — Authorization concept, not shared code or legal assurance
+**Status:** BLOCKED for production/consolidation.
+**Decision:** explore immutable estimate/version/consent/change/evidence concept with Servis Approval only after independent buyer validation and Serbian counsel review (S36). No shared service extraction, payment handling or legal guarantee.
+
+## D-017 — Incumbent kill-check before any building-manager software
+**Status:** proposed validation refinement.
+**Decision:** S41–S42 make generic management/voting/offer-intake differentiation untenable. Test a paid independent decision report against existing software and spreadsheets; use updated R0-B pricing/stop rule. Defer platform integration until real demand. Existing R0 and legal gates unchanged.
+**Reason:** published low-cost full-suite alternatives; no evidence of independent quote analysis demand or actual payment yet.
+
+## D-018 — PROPOSED (2026-12-01)
+
+Focus the shared 10h allocation on R0-B recurring manager discovery and incumbent comparison; GEFF is an upstream context, not a new product or payer assumption. Keep R0-W desk-only and defer R0-C, short-term rentals, expert pivot, insurance and showroom outreach. Preserve initial bathroom scope and all original gates/thresholds. See [snapshot](CURRENT_DECISION_SNAPSHOT.md).
+
+## D-019 — PROPOSED / DEFERRED (2026-12-02): post-renovation acceptance evidence
+
+S65–S73 establish international product-category adoption and local substitutes; no local demand or traffic-growth proof. Preserve the existing R0-B allocation and all gates. After R0-B, a manual scope-to-actual acceptance pack can be tested with repeat professional buyers against incumbent tools; rental handover and deposit reconciliation are adjacent research only. No property-management suite, payment custody, automatic liability, shared engine or production work. See market research, 2026-12-02 section, for evidence, candidate thresholds and kill criteria. No scope approval.
