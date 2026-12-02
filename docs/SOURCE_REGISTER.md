@@ -237,3 +237,15 @@ All VENDOR_CLAIM; publication dates UNKNOWN; checked 2026-12-01. No verified ado
 - S62 — Ministry municipality call | https://www.mre.gov.rs/tekst/sr/4362/javni-poziv-za-gradove-i-opstine.php | Published: 2025 (call 2025-05-05–23) | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
 - S63 — Ministry public buildings call | https://www.mre.gov.rs/vest/sr/15526/raspisan-javni-poziv-za-energetsku-sanaciju-objekata-od-javnog-znacaja.php | Published: 2026-04-09 | Checked: 2026-12-01 | EXTERNAL_EVIDENCE
 - S64 — Window supplier GEFF page | https://www.biropiramida.rs/sr/subvencije-geff | Published: UNKNOWN | Checked: 2026-12-01 | VENDOR_CLAIM
+
+## Property acceptance adjacency — checked 2026-12-02
+
+- S65 — InventoryBase, UK property reporting; vendor claims >8m cumulative reports, not annual growth | https://inventorybase.co.uk/ | Published: UNKNOWN | VENDOR_CLAIM
+- S66 — RentCheck tenant-guided inspections, move-in/out and maintenance | https://www.getrentcheck.com/ | Published: UNKNOWN | VENDOR_CLAIM
+- S67 — CX Olio local rental workflow | https://olio.rs/ | Published: UNKNOWN | VENDOR_CLAIM
+- S68 — StanCare managed apartments owner app; reports, documents, maintenance | https://play.google.com/store/apps/details?hl=sr&id=rs.stancare.owner | Published: 2026 (store listing; exact date UNKNOWN) | VENDOR_CLAIM
+- S69 — Temelj Investitor, handover and defect workflow for new-build investors | https://www.temelj.info/temelj-investitor | Published: UNKNOWN | VENDOR_CLAIM
+- S70 — Local handover template | https://dokumenta.rs/zapisnik-o-primopredaji | Published: UNKNOWN | EXTERNAL_EVIDENCE (template existence only, no legal approval)
+- S71 — Property Sage Serbian-language landlord product, deposits/documents/photos | https://www.property-sage.com/sr | Published: UNKNOWN | VENDOR_CLAIM
+- S72 — Inspector Serbian-language photo evidence and property handover | https://photo-reports.online/sr/inspector/photo-evidence-app | Published: UNKNOWN | VENDOR_CLAIM
+- S73 — GENGE handover/deposit guide, 2026 | https://genge.rs/vodici/primopredaja-stana-vracanje-kaucije | Published: 2026 (exact day UNKNOWN) | EXTERNAL_EVIDENCE (guide, not legal advice)
