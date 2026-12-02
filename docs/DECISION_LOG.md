@@ -87,3 +87,7 @@
 ## D-018 — PROPOSED (2026-12-01)
 
 Focus the shared 10h allocation on R0-B recurring manager discovery and incumbent comparison; GEFF is an upstream context, not a new product or payer assumption. Keep R0-W desk-only and defer R0-C, short-term rentals, expert pivot, insurance and showroom outreach. Preserve initial bathroom scope and all original gates/thresholds. See [snapshot](CURRENT_DECISION_SNAPSHOT.md).
+
+## D-019 — PROPOSED / DEFERRED (2026-12-02): post-renovation acceptance evidence
+
+S65–S73 establish international product-category adoption and local substitutes; no local demand or traffic-growth proof. Preserve the existing R0-B allocation and all gates. After R0-B, a manual scope-to-actual acceptance pack can be tested with repeat professional buyers against incumbent tools; rental handover and deposit reconciliation are adjacent research only. No property-management suite, payment custody, automatic liability, shared engine or production work. See market research, 2026-12-02 section, for evidence, candidate thresholds and kill criteria. No scope approval.
